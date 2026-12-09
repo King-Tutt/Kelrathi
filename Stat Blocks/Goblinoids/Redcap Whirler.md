@@ -11,8 +11,8 @@ tags:
 |         |     | MOD | SAVE |         |     | MOD | SAVE |
 | :-----: | :-: | :-: | :--: | :-----: | :-: | :-: | :--: |
 | **STR** |  8  | -1  |  -1  | **INT** | 10  | +0  |  +0  |
-| **DEX** | 16  | +3  |  +5  | **WIS** | 14  | +2  |  +2  |
-| **CON** | 12  | +1  |  +0  | **CHA** |  8  | -1  |  -1  |
+| **DEX** | 16  | +3  |  +5  | **WIS** | 10  | +0  |  +0  |
+| **CON** | 12  | +1  |  +1  | **CHA** |  8  | -1  |  -1  |
 ***Skills*** Stealth +5
 ***Senses*** Darkvision 60 ft., Passive Perception 12
 ***Languages*** Common, Goblin
