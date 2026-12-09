@@ -14,6 +14,7 @@ Brivalogn is run by a magistrate and an electorate council. Each noble house has
 
 ***Sublocations***
 - [[League of Free Companies]]
+- [[Guilds]]
 - [[Oaken Cask]]
 - [[Metropolitan Complex (working title)]]
 

@@ -11,12 +11,14 @@
             "id": "ddb50e0dcfa78d69",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.15.0"
+                "file": "Stat Blocks/Goblinoids/Redcap Whirler.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.15.0"
+              "icon": "lucide-file",
+              "title": "Redcap Whirler"
             }
           }
         ]
@@ -181,11 +183,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "665619ec84dc9eab",
+  "active": "ddb50e0dcfa78d69",
   "lastOpenFiles": [
+    "Brivalogn.md",
+    "Guilds.md",
+    "Stat Blocks/Goblinoids/Redcap Whirler.md",
+    "Adventures/Silk or Sorrow/Silk or Sorrow 2.md",
     "Adventures/Silk or Sorrow/Silk or Sorrow 1.md",
-    "Gear/Peppermint Oil.md",
     "Adventures/Silk or Sorrow/Silk or Sorrow Adventure.md",
+    "Gear/Peppermint Oil.md",
     "Images/Qill and Fang Sig.jpg",
     "Images",
     "Stat.md",
@@ -209,9 +215,6 @@
     "Darter.md",
     "Templates/Stat Block.md",
     "Stat Blocks/Goblinoids/Grimling.md",
-    "Stat Blocks/Goblinoids/Goblin Scout.md",
-    "Stat Blocks/Goblinoids/Goblin.md",
-    "Stat Blocks/Djivvimm/Djivvimm.md",
     "Stat Blocks/Dragons",
     "Stat Blocks/Djivvimm",
     "Stat Blocks/Malice",
