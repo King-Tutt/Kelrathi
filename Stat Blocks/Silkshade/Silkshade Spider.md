@@ -34,7 +34,7 @@ tags:
 ---
 ***Bite*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 4 (1d6 + 1) piercing damage. On a hit, the target must make a DC 12 Constitution saving throw, taking 3 (1d6) Poison damage on a failed save or taking half as much damage on a successful save. If the Poison damage reduces the target to 0 Hit Points, the target is Stable but has the Poisoned condition for 1 hour, even after regaining Hit Points, and is paralyzed while Poisoned in this way.
 
-***Web Snare*** _Ranged Attack Roll:_ +5 to hit, range 10/50 ft.. A Large or smaller creature hit by Web Snare is Restrained until freed. A creature can use its action to make a DC 12 Strength check, freeing itself or another creature within its reach on a success. Dealing 5 slashing damage to the net (AC 10) also frees the creature without harming it, ending the effect and destroying the net.
+***Web Snare*** _Ranged Attack Roll:_ +5 to hit, range 30/60 ft., one creature. The target hit by Web Snare is Restrained until freed. As an action, the restrained target can make a DC 12 Strength check, bursting the webbing and freeing itself on a success. The webbing can be attacked (AC 10; HP 5; vulnerability to fire damage; immunity to bludgeoning, piercing, poison, and psychic damage).
 
 ### Bonus Action
 ---

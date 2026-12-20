@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Stat Blocks/Goblinoids/Redcap Whirler.md",
+                "file": "Stat Blocks/Silkshade/Thraddocca Gangewifre.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Redcap Whirler"
+              "title": "Thraddocca Gangewifre"
             }
           }
         ]
@@ -183,45 +183,45 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "665619ec84dc9eab",
+  "active": "ddb50e0dcfa78d69",
   "lastOpenFiles": [
+    "Stat Blocks/Dragons/Majestic Feathered Water Dragon.md",
+    "Stat Blocks/Silkshade/Thraddocca Gangewifre.md",
+    "Stat Blocks/Silkshade/Silkshade Large Spider.md",
+    "Stat Blocks/Silkshade/Silkshade Spider.md",
+    "Templates/Stat Block.md",
+    "Stat Blocks/Creatures.md",
+    "Spells/Arcane Mark.md",
+    "Spells/Arcane Vault.md",
+    "Codex Brivalogna/Test.md",
+    "Templates/Act Entry.md",
+    "Templates/Spell.md",
+    "Templates/Session Notes.md",
+    "Adventures/Silk or Sorrow/Silk or Sorrow 1.md",
+    "Spells",
+    "Stat Blocks/Test.md",
+    "Adventures/One Shots/Test.md",
+    "Untitled.md",
+    "Stat Blocks/Goblinoids/Redcap Whirler.md",
     "Papa Grim.md",
     "Gear/LASER (Long-range Attack System Emitting Radiance).md",
     "Adventures/One Shots/Mind Goblins.md",
     "Adventures/One Shots",
     "Brivalogn.md",
     "Guilds.md",
-    "Stat Blocks/Goblinoids/Redcap Whirler.md",
     "Adventures/Silk or Sorrow/Silk or Sorrow 2.md",
-    "Adventures/Silk or Sorrow/Silk or Sorrow 1.md",
     "Adventures/Silk or Sorrow/Silk or Sorrow Adventure.md",
     "Gear/Peppermint Oil.md",
     "Images/Qill and Fang Sig.jpg",
     "Images",
     "Stat.md",
-    "Quill.md",
-    "Stat Blocks/Quill and Fang Agent.md",
-    "Stat Blocks/Silkshade/Silkshade Large Spider.md",
-    "Stat Blocks/Silkshade/Silkshade Spider.md",
-    "Shelesh.md",
-    "Torch and Rose.md",
-    "League of Free Companies.md",
-    "Gear/Tranquilizer Dart.md",
-    "Gear/Throwing Flask.md",
     "Gear",
-    "Stat Blocks/Creatures.md",
-    "Adventures/Halloween/Malice Hunter.md",
-    "Adventures/Halloween/Malice Hound.md",
-    "Stat Blocks/Dragons/Majestic Feathered Water Dragon.md",
-    "Stat Blocks/Beasts/Giant Darter.md",
-    "Stat Blocks/Beasts/Darter.md",
     "Stat Blocks/Beasts",
     "Stat Blocks/Dragons",
     "Stat Blocks/Djivvimm",
     "Stat Blocks/Malice",
     "Adventures/Halloween",
     "Stat Blocks/Guards",
-    "Stat Blocks/Silkshade",
     "Untitled.canvas"
   ]
 }

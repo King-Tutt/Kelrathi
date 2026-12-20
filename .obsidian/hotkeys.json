@@ -25,5 +25,14 @@
       ],
       "key": "S"
     }
+  ],
+  "quickadd:choice:3ad09501-8bb1-4124-b070-2aac523faf0c": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "P"
+    }
   ]
 }
